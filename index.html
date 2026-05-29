@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lean Lasay — Developer Profile</title>
+
+  <!-- Bootstrap 5 CDN (grid only) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<body>
+
+  <!-- HEADER + NAV -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="site-nav" aria-label="Primary navigation">
+        <span class="nav-brand">Lean Lasay</span>
+        <ul class="nav-links" role="list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO / ABOUT -->
+    <section id="about" class="hero-section" aria-labelledby="hero-name">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="avatar-wrap">
+            <img
+              src="https://placehold.co/120x120/1a1a2e/e8e0d5?text=LL"
+              alt="Avatar placeholder for Lean Lasay"
+              class="avatar"
+              width="120"
+              height="120"
+            />
+          </div>
+          <h1 id="hero-name">Lean Lasay <em>— Web Developer</em></h1>
+          <p class="tagline">I write clean code, commit often, and obsess over the craft.</p>
+          <p class="bio">
+            Junior developer at AUSPICIA Studio. I build semantic, accessible, and
+            maintainable web experiences — no div soup, no framework overload, just
+            deliberate code that lasts.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn-outline">Contact me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading" class="section-label">Skills</h2>
+        <div class="row g-3">
+
+          <div class="col-md-4">
+            <article class="skill-card">
+              <span class="skill-name">HTML</span>
+              <span class="skill-sub">Semantic markup</span>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="skill-card">
+              <span class="skill-name">CSS</span>
+              <span class="skill-sub">Custom properties &amp; layout</span>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="skill-card">
+              <span class="skill-name">Bootstrap</span>
+              <span class="skill-sub">Grid &amp; responsive design</span>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="skill-card">
+              <span class="skill-name">Git</span>
+              <span class="skill-sub">Version control</span>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="skill-card">
+              <span class="skill-name">Figma</span>
+              <span class="skill-sub">UI design basics</span>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="skill-card">
+              <span class="skill-name">VS Code</span>
+              <span class="skill-sub">Editor + extensions</span>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section-label">Projects</h2>
+        <div class="row g-4">
+
+          <div class="col-md-6">
+            <article class="project-card">
+              <img
+                src="https://placehold.co/600x340/0f0f1a/e8e0d5?text=Project+Screenshot"
+                alt="Screenshot of StudioLog project"
+                class="project-img"
+              />
+              <div class="project-body">
+                <h3 class="project-title">StudioLog</h3>
+                <p>
+                  A minimal time-tracking tool built with vanilla JS and localStorage.
+                  Designed for freelancers who need fast session logging without overhead.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="project-card">
+              <img
+                src="https://placehold.co/600x340/0f0f1a/e8e0d5?text=Project+Screenshot"
+                alt="Screenshot of Typeset project"
+                class="project-img"
+              />
+              <div class="project-body">
+                <h3 class="project-title">Typeset</h3>
+                <p>
+                  A typographic specimen page exploring CSS fluid type scales and
+                  variable fonts. No frameworks — pure HTML and custom properties.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="project-card">
+              <img
+                src="https://placehold.co/600x340/0f0f1a/e8e0d5?text=Project+Screenshot"
+                alt="Screenshot of GridBase project"
+                class="project-img"
+              />
+              <div class="project-body">
+                <h3 class="project-title">GridBase</h3>
+                <p>
+                  A responsive CSS grid playground that visualises column and row
+                  alignments in real-time. Built as a learning tool during internship.
+                </p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading" class="section-label">Contact</h2>
+        <address class="contact-block">
+          <p>
+            <span class="contact-label">Email</span>
+            <a href="mailto:2024llalasay@live.mcl.edu.ph">2024llalasay@live.mcl.edu.ph</a>
+          </p>
+          <p>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/LeanLasay" target="_blank" rel="noopener noreferrer">
+              github.com/LeanLasay
+            </a>
+          </p>
+        </address>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">&copy; 2025 Lean Lasay</p>
+      <p class="footer-built">Built with HTML &amp; CSS</p>
+    </div>
+  </footer>
+
+</body>
+</html>
