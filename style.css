@@ -1,0 +1,274 @@
+/* ============================================================
+   STYLE.CSS — Lean Lasay Developer Profile
+   ============================================================ */
+
+:root {
+  --color-bg:      #ffffff;
+  --color-text:    #111111;
+  --color-muted:   #666666;
+  --color-accent:  #2563eb;
+  --color-border:  #e5e5e5;
+  --color-surface: #f9f9f9;
+
+  --font-body:  'DM Sans', sans-serif;
+  --font-mono:  'DM Mono', monospace;
+}
+
+/* ── Base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+img { display: block; max-width: 100%; }
+ul  { list-style: none; padding: 0; margin: 0; }
+
+/* ── Header & Nav ── */
+.site-header {
+  border-bottom: 1px solid var(--color-border);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 100;
+}
+
+.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+.nav-links a:hover {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+/* ── Hero ── */
+.hero-section {
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  border: 2px solid var(--color-border);
+}
+
+.hero-section h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.hero-section h1 em {
+  font-style: normal;
+  color: var(--color-accent);
+}
+
+.tagline {
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.bio {
+  color: var(--color-muted);
+  max-width: 520px;
+  margin: 0 auto 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  background: var(--color-accent);
+  color: #fff;
+  padding: 0.6rem 1.4rem;
+  border: 2px solid var(--color-accent);
+  font-size: 0.9rem;
+  display: inline-block;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-primary:hover {
+  background: transparent;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-text);
+  padding: 0.6rem 1.4rem;
+  border: 2px solid var(--color-border);
+  font-size: 0.9rem;
+  display: inline-block;
+  transition: border-color 0.2s, color 0.2s;
+}
+.btn-outline:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+/* ── Section Label ── */
+.section-label {
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-muted);
+  margin-bottom: 2rem;
+}
+
+/* ── Skills ── */
+.skills-section {
+  padding: 4rem 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.skill-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  transition: border-color 0.2s;
+}
+.skill-card:hover { border-color: var(--color-accent); }
+
+.skill-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.skill-sub {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+/* ── Projects ── */
+.projects-section {
+  padding: 4rem 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.project-card {
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+.project-card:hover { border-color: var(--color-accent); }
+
+.project-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.project-body { padding: 1.25rem; }
+
+.project-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.project-body p {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+  margin-bottom: 0.75rem;
+}
+
+.project-link {
+  font-size: 0.85rem;
+  font-family: var(--font-mono);
+}
+
+/* ── Contact ── */
+.contact-section {
+  padding: 4rem 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.contact-block {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-block p {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.contact-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  min-width: 5rem;
+}
+
+/* ── Footer ── */
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  padding: 2rem 0;
+}
+
+.site-footer .container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.footer-copy, .footer-built {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+/* ── Responsive ── */
+@media (max-width: 767px) {
+  .hero-section h1 { font-size: 1.6rem; }
+  .nav-links { gap: 1rem; }
+  .contact-block p { flex-direction: column; gap: 0.15rem; }
+  .site-footer .container { flex-direction: column; text-align: center; }
+}
